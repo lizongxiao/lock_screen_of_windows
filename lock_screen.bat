@@ -1,0 +1,3 @@
+@echo off
+echo 正在锁定屏幕...
+rundll32.exe user32.dll,LockWorkStation 
